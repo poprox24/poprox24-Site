@@ -50,7 +50,9 @@
 
 		<div id="viewChat" class="cb-container">
 			<div class="cb-header">
-				<div class="cb-title">Comments :3</div>
+				<a href="/privacy" class="cb-help-btn" aria-label="Privacy info" title="Privacy"
+					onclick="event.stopPropagation()">?</a>
+				<div class="cb-title" style="flex:1;margin-left:10px;">Comments :3</div>
 				<button id="cbClose" class="cb-close-btn">×</button>
 			</div>
 
@@ -530,8 +532,8 @@
 						.
 					</p>
 					<p style="margin: 0; white-space: nowrap;">
-						Unique views:
-						<span id="viewcount" aria-live="polite">...</span>
+						<a href="/privacy" style="color:inherit;">Privacy</a> • Unique views:
+						<span id="viewcount">...</span>
 					</p>
 				</div>
 			</footer>
