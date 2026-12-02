@@ -271,6 +271,22 @@
 					color: #fff;
 				}
 
+				.cb-help-btn {
+					width: 22px;
+					height: 22px;
+					border-radius: 50%;
+					border: 1px solid var(--glass-border);
+					color: var(--text-muted);
+					font-size: 13px;
+					line-height: 20px;
+					text-align: center;
+					text-decoration: none;
+				}
+
+				.cb-help-btn:hover {
+					color: #fff;
+				}
+
 				/* Content Area */
 				.cb-content {
 					flex: 1;
@@ -1082,7 +1098,9 @@
 
 		<div id="viewChat" class="cb-container">
 			<div class="cb-header">
-				<div class="cb-title">Comments :3</div>
+				<a href="/privacy" class="cb-help-btn" aria-label="Privacy info" title="Privacy"
+					onclick="event.stopPropagation()">?</a>
+				<div class="cb-title" style="flex:1;margin-left:10px;">Comments :3</div>
 				<button id="cbClose" class="cb-close-btn">×</button>
 			</div>
 
@@ -1342,18 +1360,12 @@
 			<footer>
 				<div style="display: flex; justify-content: space-between; align-items: center;">
 					<p class="small" style="margin: 0; text-align: center; flex: 1;">
-						Lucy, if you're reading this, please kill yourself you fucking sociopath. I know everything was
-						a lie, including the brain cancer.
-					</p>
-				</div>
-				<div style="display: flex; justify-content: space-between; align-items: center;">
-					<p class="small" style="margin: 0; text-align: center; flex: 1;">
 						Poprox's wet basement - maintained with low
 						liability and high sarcasm. Last edited:
 						<em>on mood cycle.</em>
 					</p>
 					<p style="margin: 0; white-space: nowrap;">
-						Unique views:
+						<a href="/privacy" style="color:inherit;">Privacy</a> • Unique views:
 						<span id="viewcount">...</span>
 					</p>
 				</div>
